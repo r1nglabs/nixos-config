@@ -92,6 +92,7 @@
       ./modules/podman.nix
       ./modules/llama-cpp.nix
       ./modules/mitmproxy.nix
+      ./modules/exiftool.nix
 
       # gui
       ./modules/steam.nix
