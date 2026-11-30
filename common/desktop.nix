@@ -93,6 +93,7 @@
       ./modules/llama-cpp.nix
       ./modules/mitmproxy.nix
       ./modules/exiftool.nix
+      ./modules/nodejs.nix
 
       # gui
       ./modules/steam.nix
@@ -114,6 +115,7 @@
       ./modules/darktable.nix
       ./modules/rawtherapee.nix
       ./modules/libreoffice.nix
+      ./modules/gimp.nix
       #./modules/splayer.nix
       #./modules/tor.nix
       #./modules/gram.nix
