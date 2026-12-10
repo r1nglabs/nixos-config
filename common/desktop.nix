@@ -23,6 +23,7 @@
       ./base/alsa-utils.nix
       ./base/keyd.nix
       ./base/ncdu.nix
+      ./base/zoxide.nix
       ./base/nmap.nix
 
       #./graphics/gnome.nix
