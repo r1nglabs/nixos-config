@@ -12,6 +12,7 @@
       ./base/ripgrep.nix
       ./base/fzf.nix
       ./base/fd.nix
+      ./base/fetch.nix
       ./base/fastfetch.nix
       ./base/tealdeer.nix
       ./base/flatpak.nix
@@ -101,7 +102,6 @@
       ./modules/steam.nix
       ./modules/mangohud.nix
       ./modules/gamemode_gamescope.nix
-      ./modules/zotero.nix
       ./modules/sqlitebrowser.nix
       ./modules/fragments.nix
       ./modules/buffer.nix
