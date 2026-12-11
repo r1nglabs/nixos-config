@@ -17,11 +17,6 @@
   networking.hostName = "mercury";
   networking.networkmanager.wifi.backend = "wpa_supplicant";
 
-  # zotero 依赖了停止安全维护的内核
-  nixpkgs.config.permittedInsecurePackages = [
-    "firefox-esr-140-bin-unwrapped-140.17.0esr"
-  ];
-
   # 扬声器没声音 bug
   boot.kernelModules = [ "ec_sys" ];
   boot.extraModprobeConfig = ''

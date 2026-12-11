@@ -13,20 +13,19 @@
       ./base/fzf.nix
       ./base/fd.nix
       ./base/fetch.nix
-      ./base/fastfetch.nix
       ./base/tealdeer.nix
       ./base/flatpak.nix
       ./base/yazi.nix
       ./base/brightnessctl.nix
       ./base/btop.nix
       ./base/v2raya.nix
-      ./base/emacs.nix
       ./base/alsa-utils.nix
       ./base/keyd.nix
-      ./base/ncdu.nix
       ./base/zoxide.nix
       ./base/direnv.nix
       ./base/nmap.nix
+      ./base/ffmpeg.nix
+      ./base/podman.nix
 
       #./graphics/gnome.nix
       ./graphics/display_manager.nix
@@ -59,11 +58,9 @@
       ./graphics/gnome-decoder.nix
       ./graphics/screen_shot.nix
       ./graphics/gnome-text-editor.nix
-      ./graphics/motrix-next.nix
+      ./graphics/rayburst.nix
       ./graphics/libnotify.nix
       ./graphics/overskride.nix
-      ./graphics/walker.nix
-      ./graphics/elephant.nix
 
       # cli
       #./modules/sshd.nix
@@ -75,6 +72,7 @@
       #./modules/lilypond.nix
       #./modules/pandoc.nix
       ./modules/playerctl.nix
+      ./modules/ncdu.nix
       ./modules/tts.nix
       ./modules/kvm-qemu.nix
       ./modules/android.nix
@@ -90,9 +88,7 @@
       ./modules/vulkan-tools.nix
       ./modules/tombi.nix
       ./modules/pciutils.nix
-      ./modules/ffmpeg.nix
       ./modules/nethogs.nix
-      ./modules/podman.nix
       ./modules/llama-cpp.nix
       ./modules/mitmproxy.nix
       ./modules/exiftool.nix
