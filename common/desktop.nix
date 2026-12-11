@@ -24,6 +24,7 @@
       ./base/keyd.nix
       ./base/ncdu.nix
       ./base/zoxide.nix
+      ./base/direnv.nix
       ./base/nmap.nix
 
       #./graphics/gnome.nix

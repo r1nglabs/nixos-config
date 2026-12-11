@@ -1,4 +1,4 @@
-{ pkgs, config, ... }:
+{ nixpkgs, pkgs, config, ... }:
 {
   imports =
     [
@@ -6,7 +6,6 @@
       ../../common/laptop.nix
     ];
   system.stateVersion = "26.05";
-
 
   boot.kernelParams = [
     # 修复屏幕随机位置闪烁像素线
@@ -17,6 +16,11 @@
 
   networking.hostName = "mercury";
   networking.networkmanager.wifi.backend = "wpa_supplicant";
+
+  # zotero 依赖了停止安全维护的内核
+  nixpkgs.config.permittedInsecurePackages = [
+    "firefox-esr-140-bin-unwrapped-140.17.0esr"
+  ];
 
   # 扬声器没声音 bug
   boot.kernelModules = [ "ec_sys" ];
